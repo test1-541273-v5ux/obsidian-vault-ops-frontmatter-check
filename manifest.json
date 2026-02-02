@@ -1,0 +1,10 @@
+{
+  "id": "vault-ops-frontmatter-check",
+  "name": "Vault Ops - Frontmatter Check",
+  "version": "0.1.1",
+  "minAppVersion": "1.5.0",
+  "description": "Vault Ops - Frontmatter Check handles frontmatter completeness with command palette run and delivers metadata compliance report as notice panel.",
+  "author": "YourCompany",
+  "authorUrl": "https://example.com",
+  "isDesktopOnly": false
+}

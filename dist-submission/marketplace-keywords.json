@@ -1,0 +1,104 @@
+{
+  "primaryKeywords": [
+    "obsidian",
+    "vault",
+    "maintenance",
+    "writing",
+    "hygiene",
+    "productivity",
+    "pkm",
+    "knowledge",
+    "notes",
+    "ops"
+  ],
+  "secondaryKeywords": [
+    "tasks",
+    "notice-tool",
+    "as-tool",
+    "delivers-tool",
+    "compliance-tool",
+    "command-tool",
+    "capture",
+    "ops-tool",
+    "obsidian_plugin",
+    "analytics-events"
+  ],
+  "tags": [
+    "obsidian",
+    "vault",
+    "maintenance",
+    "writing",
+    "hygiene",
+    "productivity",
+    "pkm",
+    "knowledge",
+    "notes",
+    "ops",
+    "tasks",
+    "notice-tool",
+    "as-tool",
+    "delivers-tool",
+    "compliance-tool",
+    "command-tool",
+    "capture",
+    "ops-tool",
+    "obsidian_plugin",
+    "analytics-events",
+    "obsidian-plugin",
+    "check",
+    "run",
+    "delivers"
+  ],
+  "synonyms": {
+    "notes": [
+      "documents",
+      "entries",
+      "knowledge"
+    ],
+    "obsidian_plugin": [
+      "obsidianplugin-ops",
+      "obsidianplugin-workflow",
+      "obsidianplugin-tool"
+    ],
+    "analytics-events": [
+      "analytics-events-ops",
+      "analytics-events-workflow",
+      "analytics-events-tool"
+    ],
+    "check": [
+      "check-ops",
+      "check-workflow",
+      "check-tool"
+    ],
+    "run": [
+      "run-ops",
+      "run-workflow",
+      "run-tool"
+    ],
+    "delivers": [
+      "delivers-ops",
+      "delivers-workflow",
+      "delivers-tool"
+    ],
+    "obsidian": [
+      "obsidian-ops",
+      "obsidian-workflow",
+      "obsidian-tool"
+    ],
+    "command": [
+      "command-ops",
+      "command-workflow",
+      "command-tool"
+    ],
+    "productivity": [
+      "focus",
+      "efficiency",
+      "workflow"
+    ],
+    "templates": [
+      "blueprints",
+      "presets",
+      "starters"
+    ]
+  }
+}
